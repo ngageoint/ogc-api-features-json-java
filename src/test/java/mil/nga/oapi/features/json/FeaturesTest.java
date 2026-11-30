@@ -4,12 +4,12 @@ import java.util.List;
 
 import org.junit.Test;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 
 import junit.framework.TestCase;
 import mil.nga.sf.geojson.Feature;
 import mil.nga.sf.geojson.FeatureConverter;
+import tools.jackson.databind.exc.JsonNodeException;
 
 /**
  * Features tests
@@ -340,11 +340,11 @@ public class FeaturesTest {
 	/**
 	 * Test a feature collection
 	 * 
-	 * @throws JsonProcessingException
+	 * @throws JsonNodeException
 	 *             upon error
 	 */
 	@Test
-	public void testFeatureCollection() throws JsonProcessingException {
+	public void testFeatureCollection() throws JsonNodeException {
 
 		String content = "{\n" + "  \"type\": \"FeatureCollection\",\n"
 				+ "  \"features\": [\n" + "    {\n"

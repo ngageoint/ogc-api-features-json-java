@@ -3,7 +3,7 @@ package mil.nga.oapi.features.json;
 import java.util.List;
 
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
-import com.fasterxml.jackson.core.type.TypeReference;
+import tools.jackson.core.type.TypeReference;
 
 import mil.nga.sf.geojson.FeatureConverter;
 import mil.nga.sf.util.SFException;

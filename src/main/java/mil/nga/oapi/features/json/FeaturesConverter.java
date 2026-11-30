@@ -1,6 +1,6 @@
 package mil.nga.oapi.features.json;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 
 import mil.nga.sf.geojson.FeatureConverter;
 
